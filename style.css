@@ -1,0 +1,303 @@
+
+/* ===================
+   BODY
+===================== */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    color: #D8CDBD;
+    background-color: #000000;
+    font-family: "Oswald", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 28px;
+    margin: 0;
+    padding: 0 16px;
+}
+
+/* ===================
+   TYPOGRAPHY
+===================== */
+
+h1 {
+    color: #E13B32;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 48px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin: 8px 0 16px 0;
+}
+
+h2 {
+    color: #E13B32;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 32px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 0 0 16px 0;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #91A678;
+}
+
+ul,
+p {
+    margin: 0 0 16px 0;
+}
+
+a {
+    color: #91A678;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #E13B32;
+}
+
+strong {
+    font-weight: 700;
+}
+
+/* ===================
+   MAIN COLUMN
+   720 pixels, centered
+===================== */
+
+.header-content,
+main,
+footer {
+    max-width: 720px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+/* ===================
+   HEADER
+===================== */
+
+header {
+    padding-top: 32px;
+}
+
+header img {
+    display: block;
+    width: 100%;
+    max-width: 1200px;
+    height: auto;
+    margin: 0 auto 32px auto;
+}
+
+.project-label {
+    color: #91A678;
+    font-size: 18px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #D8CDBD;
+    margin-bottom: 32px;
+}
+
+/* ===================
+   NAVIGATION
+===================== */
+
+nav {
+    padding: 16px 0;
+    border-top: 1px solid #91A678;
+    border-bottom: 1px solid #91A678;
+}
+nav li:not(:last-child) {border-right: 1px solid #91A678;
+    padding-right: 16px;}
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+nav a:hover {
+    color: #E13B32;
+    text-decoration: underline;
+}
+
+/* ===================
+   SECTIONS
+===================== */
+
+section {
+    padding-top: 64px;
+}
+
+.number {
+    color: #91A678;
+    margin-right: 8px;
+}
+
+section p {
+    line-height: 28px;
+}
+
+/* ===================
+   FIGURES
+===================== */
+
+figure {
+    margin: 32px 0 0 0;
+}
+
+figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.figure-label {
+    color: #91A678;
+    font-size: 18px;
+    letter-spacing: 2px;
+    padding: 8px 0;
+    border-top: 1px solid #91A678;
+}
+
+figcaption {
+    font-size: 18px;
+    line-height: 24px;
+    color: #D8CDBD;
+    margin-top: 8px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #91A678;
+}
+
+/* ===================
+   INPUT PROCESS OUTPUT
+===================== */
+
+.system {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-top: 32px;
+    margin-bottom: 32px;
+}
+
+.system-box {
+    border: 1px solid #91A678;
+    padding: 16px;
+    transition: border-color 0.3s ease;
+}
+
+.system-box:hover {
+    border-color: #E13B32;
+}
+
+.system-box span {
+    display: block;
+    color: #91A678;
+    font-size: 18px;
+    margin-bottom: 16px;
+    letter-spacing: 1px;
+}
+
+.system-box strong {
+    display: block;
+    color: #E13B32;
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.system-box p {
+    color: #D8CDBD;
+    font-size: 18px;
+    margin: 0;
+}
+
+/* ===================
+   FOOTER
+===================== */
+
+footer {
+    margin-top: 64px;
+    padding: 32px 0;
+    border-top: 1px solid #91A678;
+    font-size: 18px;
+    line-height: 24px;
+    color: #D8CDBD;
+}
+
+.footer-label {
+    color: #E13B32;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 16px;
+}
+
+footer p {
+    margin: 0 0 8px 0;
+}
+
+.back-top {
+    display: inline-block;
+    margin-top: 16px;
+    padding: 8px 16px;
+    border: 1px solid #91A678;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.back-top:hover {
+    color: #E13B32;
+    border-color: #E13B32;
+}
+
+/* ===================
+   MOBILE RESPONSIVE
+===================== */
+
+@media (max-width: 600px) {
+
+    .system {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding-top: 32px;
+    }
+
+    h1 {
+        letter-spacing: 1px;
+    }
+
+    nav ul {
+        gap: 8px 16px;
+    }
+}
+
+/* ===================
+   REDUCED MOTION
+===================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    a,
+    .system-box {
+        transition: none;
+    }
+}
